@@ -7,6 +7,7 @@ from classes.mage import Mage
 from attack import attack
 from classes.square import Square
 from classes.circle import Circle
+from classes.payment_method import PaymentMethod
 
 for method in [CreditCard(), PayPal(), ApplePay()]:
     print(checkout(method, 100))
